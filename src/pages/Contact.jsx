@@ -51,7 +51,6 @@ const Contact = () => {
                 <div className="info-content">
                   <h3>Email</h3>
                   <p>info@renatusfoundation.org</p>
-                  <p>volunteer@renatusfoundation.org</p>
                 </div>
               </div>
               <div className="info-item">
@@ -60,13 +59,6 @@ const Contact = () => {
                   <h3>Phone</h3>
                   <p>(555) 123-4567</p>
                   <p>Monday - Friday, 9 AM - 5 PM</p>
-                </div>
-              </div>
-              <div className="info-item">
-                <div className="info-icon">📍</div>
-                <div className="info-content">
-                  <h3>Address</h3>
-                  <p>123 Foundation Way<br />City, State 12345</p>
                 </div>
               </div>
               <div className="info-item">
