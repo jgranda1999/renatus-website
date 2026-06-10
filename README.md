@@ -1,16 +1,92 @@
-# React + Vite
+# Renatus Foundation Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Official marketing site for **The Renatus Foundation** — an independent nonprofit focused on transforming legacies through mentorship, education, community development, and faith-based guidance.
 
-Currently, two official plugins are available:
+**Live repository:** [github.com/jgranda1999/renatus-website](https://github.com/jgranda1999/renatus-website)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
 
-## React Compiler
+- [React 19](https://react.dev/) + [Vite 7](https://vite.dev/)
+- [React Router 7](https://reactrouter.com/) for client-side routing
+- Plain CSS (component-scoped stylesheets, no UI framework)
+- ESLint for linting
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the ESLint configuration
+### Prerequisites
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Node.js 18+ (recommended)
+- npm
+
+### Install & run
+
+```bash
+npm install
+npm run dev
+```
+
+The dev server starts at `http://localhost:5173` by default.
+
+### Other scripts
+
+```bash
+npm run build    # Production build → dist/
+npm run preview  # Preview production build locally
+npm run lint     # Run ESLint
+```
+
+## Pages & Routes
+
+| Route | Page | Description |
+|-------|------|-------------|
+| `/` | Home | Hero, focus areas, featured programs, promise, call to action |
+| `/programs` | Programs | Program listings with category cards and CTA |
+| `/mission` | Our Mission | Vision, values, approach diagram, CTA |
+| `/our-story` | Our Story | Foundation history and timeline |
+| `/our-team` | Our Team | Leadership bios with scroll-reveal layout |
+| `/get-involved` | Ways to Get Involved | Mentee, mentor, donate, and partner pathways |
+| `/contact` | Contact | Contact form and organization details |
+
+## Project Structure
+
+```
+src/
+├── components/       # Shared UI (Header, Footer, HeroSection, etc.)
+├── pages/            # Route-level page components + CSS
+├── hooks/            # Reusable hooks (e.g. useInView for scroll animations)
+├── assets/images/    # Logos, team photos, social icons
+├── styles/           # Global styles and brand tokens (App.css)
+├── App.jsx           # Router and layout shell
+└── main.jsx          # App entry point
+```
+
+## Features
+
+- **Responsive layout** across desktop, tablet, and mobile
+- **Scroll-triggered animations** on Our Team and Get Involved (via `useInView` + Intersection Observer; respects `prefers-reduced-motion`)
+- **Consistent page patterns** — hero sections, overlapping content panels, and green gradient CTAs
+- **Brand design system** — CSS custom properties for green/gold palette, Georgia serif typography, reusable button styles
+
+### Brand colors
+
+| Token | Value | Usage |
+|-------|-------|-------|
+| `--primary-green` | `#3C4A2E` | Headings, primary buttons, hero backgrounds |
+| `--secondary-gold` | `#D4C098` | Accents, subtitles |
+| `--background-light` | `#F8F9FA` | Section backgrounds |
+
+## Development Notes
+
+- **Scoped CSS class names** are used on pages that share similar patterns (e.g. `programs-list-*`, `involve-*`, `featured-programs-*`) to avoid stylesheet collisions across the app.
+- **Images** imported in Vite must be rendered with `<img src={importedUrl} />` — imported assets resolve to URL strings at build time.
+- Page transitions and smooth scroll-to-top run on route changes in `App.jsx`.
+
+## Contact
+
+- **Email:** info@renatusfoundation.org
+- **Phone:** +1 (973) 223-2047
+- **Address:** 1 Washington Ave Blg 16 APT 9A, Morristown, NJ 07960
+
+---
+
+© 2021–2025 Renatus Foundation. All rights reserved.
