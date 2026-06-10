@@ -35,6 +35,35 @@ npm run preview  # Preview production build locally
 npm run lint     # Run ESLint
 ```
 
+Preview the GitHub Pages build locally:
+
+```bash
+npm run build && npm run preview
+# Open http://localhost:4173/renatus-website/
+```
+
+## Deployment (GitHub Pages)
+
+This site deploys automatically from `main` via GitHub Actions. GitHub Pages serves the **built** static files from `dist/`, not the React source directly — that is why you cannot deploy raw `main` as-is.
+
+**Live URL:** [https://jgranda1999.github.io/renatus-website/](https://jgranda1999.github.io/renatus-website/)
+
+### One-time GitHub setup
+
+1. Push the repo (including `.github/workflows/deploy.yml`) to `main`.
+2. On GitHub, open **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions** (not “Deploy from a branch”).
+4. After the workflow runs, the site will be available at the URL above.
+
+Each push to `main` triggers a new build and deploy.
+
+### How it works
+
+- `vite.config.js` sets `base: '/renatus-website/'` for production builds.
+- `App.jsx` passes that base path to React Router so client-side routes work.
+- A `404.html` copy of `index.html` is generated for SPA routing on GitHub Pages.
+- The workflow in `.github/workflows/deploy.yml` runs `npm ci`, `npm run build`, and publishes `dist/` to GitHub Pages.
+
 ## Pages & Routes
 
 | Route | Page | Description |

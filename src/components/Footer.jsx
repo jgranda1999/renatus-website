@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import './Footer.css';
 import renatusLionWhite from '../assets/images/renatus_lion_white.svg';
 import facebookIcon from '../assets/images/facebook.png';
@@ -37,12 +38,12 @@ const Footer = () => {
           <div className="footer-section">
             <h4>Quick Links</h4>
             <ul className="footer-links">
-              <li><a href="/programs">Programs</a></li>
-              <li><a href="/mission">Our Mission</a></li>
-              <li><a href="/our-story">Our Story</a></li>
-              <li><a href="/our-team">Our Team</a></li>
-              <li><a href="/get-involved">Ways to Get Involved</a></li>
-              <li><a href="/contact">Contact</a></li>
+              <li><Link to="/programs">Programs</Link></li>
+              <li><Link to="/mission">Our Mission</Link></li>
+              <li><Link to="/our-story">Our Story</Link></li>
+              <li><Link to="/our-team">Our Team</Link></li>
+              <li><Link to="/get-involved">Ways to Get Involved</Link></li>
+              <li><Link to="/contact">Contact</Link></li>
             </ul>
           </div>
 
@@ -87,9 +88,9 @@ const Footer = () => {
           <div className="footer-bottom-content">
             <p>&copy; 2021-2025 Renatus Foundation. All rights reserved.</p>
             <div className="footer-bottom-links">
-              <a href="/privacy">Privacy Policy</a>
-              <a href="/terms">Terms of Service</a>
-              <a href="/accessibility">Accessibility</a>
+              <Link to="/privacy">Privacy Policy</Link>
+              <Link to="/terms">Terms of Service</Link>
+              <Link to="/accessibility">Accessibility</Link>
             </div>
           </div>
         </div>
