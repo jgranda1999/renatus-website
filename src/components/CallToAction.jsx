@@ -10,7 +10,7 @@ const CallToAction = () => {
             <h2>Ready to Make a Difference?</h2>
             <p>
               Join us in transforming legacies and empowering individuals. Whether you're 
-              looking to volunteer, donate, or partner with us, there are many ways to get involved.
+              looking to be a mentee, volunteer, donate, or partner with us, there are many ways to get involved.
             </p>
           </div>
           <div className="cta-actions">

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import './Mission.css';
 
 const Mission = () => {
@@ -24,7 +25,7 @@ const Mission = () => {
               <p>
                 We envision a world where every individual has access to the support, 
                 guidance, and opportunities they need to reach their full potential. 
-                Through our comprehensive approach to personal development, we aim to 
+                Through our faith-based comprehensive approach to personal development, we aim to 
                 create a ripple effect of positive change that transforms not just 
                 individual lives, but entire communities.
               </p>
@@ -51,19 +52,10 @@ const Mission = () => {
           <h2>Our Core Values</h2>
           <div className="values-grid">
             <div className="value-item">
-              <div className="value-icon">🤝</div>
-              <h3>Integrity</h3>
+              <div className="value-icon">🙏</div>
+              <h3>Faith</h3>
               <p>
-                We operate with the highest standards of honesty, transparency, and 
-                ethical conduct in all our interactions and programs.
-              </p>
-            </div>
-            <div className="value-item">
-              <div className="value-icon">❤️</div>
-              <h3>Compassion</h3>
-              <p>
-                We approach every individual with empathy, understanding, and genuine 
-                care for their well-being and success.
+                We believe in the power of faith and hope as our anchors, and we are committed to sharing this with others.
               </p>
             </div>
             <div className="value-item">
@@ -72,6 +64,14 @@ const Mission = () => {
               <p>
                 We strive for excellence in everything we do, continuously improving 
                 our programs and services to maximize impact.
+              </p>
+            </div>
+            <div className="value-item">
+              <div className="value-icon">❤️</div>
+              <h3>Compassion</h3>
+              <p>
+                We approach every individual with empathy, understanding, and genuine 
+                care for their well-being and success.
               </p>
             </div>
             <div className="value-item">
@@ -148,29 +148,24 @@ const Mission = () => {
         </div>
       </section>
 
-      <section className="mission-impact section-dark">
+      <section className="mission-cta section-light">
         <div className="container">
-          <div className="impact-content">
-            <h2>Making a Difference</h2>
-            <p>
-              Our mission is not just words on a page—it's a living commitment that 
-              drives everything we do. Every program we create, every relationship we 
-              build, and every life we touch is guided by our unwavering dedication to 
-              transformation and empowerment.
-            </p>
-            <div className="mission-stats">
-              <div className="stat-item">
-                <div className="stat-number">1,000+</div>
-                <div className="stat-label">Lives Impacted</div>
-              </div>
-              <div className="stat-item">
-                <div className="stat-number">500+</div>
-                <div className="stat-label">Mentorship Matches</div>
-              </div>
-              <div className="stat-item">
-                <div className="stat-number">50+</div>
-                <div className="stat-label">Community Partners</div>
-              </div>
+          <div className="mission-cta-content">
+            <div className="mission-cta-text">
+              <h2>Ready to Be Part of the Mission?</h2>
+              <p>
+                Our mission comes to life through people like you — mentees, mentors, volunteers,
+                partners, and supporters who believe in transforming legacies, not just lives.
+                Take the next step and help us build stronger communities together.
+              </p>
+            </div>
+            <div className="mission-cta-actions">
+              <Link to="/get-involved" className="btn btn-primary">
+                Get Involved
+              </Link>
+              <Link to="/programs" className="btn btn-secondary">
+                Explore Programs
+              </Link>
             </div>
           </div>
         </div>
